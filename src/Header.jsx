@@ -1,5 +1,5 @@
-import { SparklesIcon } from "../../../../../Downloads/sparkles-edited";
-import { DownArrowIcon } from "../../../../../Downloads/down-arrow-edited (1)";
+import { SparklesIcon } from "./assets/sparkles-edited"; 
+import { DownArrowIcon } from "./assets/down-arrow-edited";
 
 function Header (params) {
     // JS CODE

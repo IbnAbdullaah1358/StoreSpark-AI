@@ -1,0 +1,5 @@
+export function SparklesIcon({ size = 48, ...props }) {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width={size} height={size} {...props}><g transform="translate(12 12) rotate(0) scale(1 1) scale(1) translate(-12 -12)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 152 152" preserveAspectRatio="xMidYMid meet"><g dataname="Layer 2"><g dataname="48.sparkles"><circle cx="76" cy="76" r="76" fill="#3D4643"/><g fill="#2563EB"><path d="M138.06 119.89a76.25 76.25 0 0 1-37.3 28L28.93 76.05C59.27 77.67 61.58 43.4 61.58 43.4zM151.36 85.9a75.29 75.29 0 0 1-8 25.24L79.86 47.6s17.76-1.31 16.6-16.6z"/></g><g fill="#00BC7D"><path d="m73.13 64.5 21.1 11.55-21.1 11.54-11.54 21.1-11.55-21.1-21.1-11.54 21.1-11.55 11.55-21.1zM102.33 41.73l10.73 5.87-10.73 5.87-5.87 10.72-5.86-10.72-10.73-5.87 10.73-5.87L96.46 31zM102.33 98.53l10.73 5.87-10.73 5.87L96.46 121l-5.86-10.73-10.73-5.87 10.73-5.87 5.86-10.72z"/></g></g></g></svg></g></svg>
+  );
+}
